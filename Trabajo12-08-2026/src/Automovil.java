@@ -1,0 +1,42 @@
+public class Automovil extends Vehiculo {
+
+    private int numeroPuertas;
+    private String tipoCombustible;
+
+
+    public Automovil(int numeroPuertas, String tipoCombustible) {
+        this.numeroPuertas = numeroPuertas;
+        this.tipoCombustible = tipoCombustible;
+    }
+
+    public Automovil(int anio, String marca, String modelo, String placa, double precioBase, int numeroPuertas, String tipoCombustible) {
+        super(anio, marca, modelo, placa, precioBase);
+        this.numeroPuertas = numeroPuertas;
+        this.tipoCombustible = tipoCombustible;
+    }
+
+    public int getNumeroPuertas() {
+        return numeroPuertas;
+    }
+
+    public void setNumeroPuertas(int numeroPuertas) {
+        this.numeroPuertas = numeroPuertas;
+    }
+
+    public String getTipoCombustible() {
+        return tipoCombustible;
+    }
+
+    public void setTipoCombustible(String tipoCombustible) {
+        this.tipoCombustible = tipoCombustible;
+    }
+
+
+    @Override
+    public String toString() {
+        return "Automovil{" +
+                "numeroPuertas=" + numeroPuertas +
+                ", tipoCombustible='" + tipoCombustible + '\'' +
+                '}';
+    }
+}
